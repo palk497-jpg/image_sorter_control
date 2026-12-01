@@ -1,5 +1,5 @@
 {
-  "active": false,
+  "active": true,
   "message": "Tool is active.",
   "version": "1.0.0"
 }
